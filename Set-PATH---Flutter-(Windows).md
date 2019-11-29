@@ -15,4 +15,4 @@
 ***Confirm everything with Flutter Doctor in Command Prompt(Run as Administrator)***  
 ```flutter doctor```
 
-***Contact any of the Mentors if you face any issue with the installation***
+***Install [Teamviewer](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Teamviewer-Setup-(Optional)) and contact your Mentor if you face any issue with the setting up the PATH***
