@@ -1,16 +1,18 @@
-## Introduction
-- Git is a free and open-source version control system, that helps you keep track of changes to files in a 
+## ![Github-logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa4XOUksQogR6mtCBwKQdMZZ0DLdBnUcAPz_Y15UMAoZO76C4W&s)
+
+Github is a free and open-source version control system, that helps you keep track of changes to files in a 
   filesystem/repository over time. It has been an industry standard for a while now. Git comes with the git-shell 
   which has a set of nifty commands that can help you do all sorts of things on your repositories.
-- Github is a service that hosts your repositories online and lets you collaborate with others through it. You can 
+
+Github is a service that hosts your repositories online and lets you collaborate with others through it. You can 
   use Github through the browser or the git-shell on your pc.
 
 # How to Install Git and Github
 
-- ## Installing *Git* on *Windows*
+- ### Installing **Git** on **Windows**
   **Download** *Git* from [Git for Windows](http://msysgit.github.io/) and **install it**
 
-- ## Installing *Git* on *Linux*
+- ### Installing **Git** on **Linux**
 
 Determine onwhich *Linux* distribution your system is based on. See [List of Linux distributions – Wikipedia](http://en.wikipedia.org/wiki/List_of_Linux_distributions) for a list. Most *Linux* systems – including *Ubuntu* – are *Debian*-based.
 
@@ -27,7 +29,7 @@ sudo apt-get install git
 
 You can use *Git* now.
 
-- ## ***Installing *Git* on a *Mac****
+- ### Installing **Git** on a **Mac**
 
 [Open a terminal window](http://www.youtube.com/watch?v=zw7Nd67_aFw).
 
@@ -54,7 +56,7 @@ brew install git
 
 **You can use *Git* now.**
 
-## Commands you'll need in this project
+# Commands you'll need in this project
 >First, create a Github ID, then move on.
 
 - Clone the IECSE Dev Winter Project repository  
