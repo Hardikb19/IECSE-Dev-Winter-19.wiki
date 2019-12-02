@@ -28,7 +28,7 @@ Flutter comes up with an awesome command line utility to check if your machine i
 It help guide developers through setting up the local development environment for both iOS and Android. Flutter Doctor inspects which tools are installed on the local machine and which tools need to be configured. Once the Flutter Doctor command is happy, we can carry on creating a new Flutter app.
 
 # Editor
-So for your default editor , we recommend you guys to use ***vs code*** , as its a lightweight ide compared to android studio.
+So for your default editor , we recommend you guys to use ***VS Code*** , as its a lightweight IDE compared to Android Studio.
 
 # Project Structure
 
