@@ -6,9 +6,6 @@
 
 Before you go ahead with this we strongly recommend you download Teamviewer as your mentor can then help you remotely debug whatever issue you are facing.
 
-# Editor
-So for your default editor , we recommend you guys to use *vs code* , as its a lightweight ide compared to android studio
-
 > ### Windows
 To setup Flutter on Windows, follow these [official guidelines](https://flutter.dev/docs/get-started/install)
 
@@ -17,6 +14,7 @@ To setup Flutter on MacOS, follow these [official guidelines](https://flutter.de
 
 > ### Linux
 To setup Flutter on Linux, follow these [official guidelines](https://flutter.dev/docs/get-started/install)
+
 
 ## Flutter Doctor
 
@@ -29,6 +27,8 @@ Flutter comes up with an awesome command line utility to check if your machine i
 
 It help guide developers through setting up the local development environment for both iOS and Android. Flutter Doctor inspects which tools are installed on the local machine and which tools need to be configured. Once the Flutter Doctor command is happy, we can carry on creating a new Flutter app.
 
+# Editor
+So for your default editor , we recommend you guys to use ***vs code*** , as its a lightweight ide compared to android studio.
 
 # Project Structure
 
