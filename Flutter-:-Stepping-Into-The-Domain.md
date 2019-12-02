@@ -6,6 +6,9 @@
 
 Before you go ahead with this we strongly recommend you download Teamviewer as your mentor can then help you remotely debug whatever issue you are facing.
 
+# Editor
+So for your default editor , we recommend you guys to use *vs code* , as its a lightweight ide compared to android studio
+
 > ### Windows
 To setup Flutter on Windows, follow these [official guidelines](https://flutter.dev/docs/get-started/install)
 
