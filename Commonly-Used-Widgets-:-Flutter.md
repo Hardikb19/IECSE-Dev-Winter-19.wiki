@@ -1,4 +1,8 @@
-# Assets
+# Task 1
+
+Here we will discuss about adding Assets to your project and using widgets to use these assets and build a functioning app
+
+## Assets
 
 **Flutter apps** can include both **code and assets** (sometimes called resources). An asset is a file that is bundled and deployed with your app, and is accessible at runtime. 
 
@@ -54,7 +58,7 @@ flutter:
 >```
 
 
-# Task 1 - Commonly Used Widgets
+## Commonly Used Widgets
 
 For Task 1 we expect you to use certain commonly used Widgets like rows, columns, Containers etc
 
