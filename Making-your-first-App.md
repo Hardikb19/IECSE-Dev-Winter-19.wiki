@@ -12,4 +12,4 @@ Develop an app which displays information about events. You can take any number 
 Think about the UI yourself and try to keep it clean and simplistic.
 
 # Sample Screenshot for your reference:
-[ss](i.imgur.com/4p884ig.png)
+![Image](i.imgur.com/4p884ig.png)
