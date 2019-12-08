@@ -3,7 +3,7 @@ Let's understand the default flutter code.
 # Import statements
 This is where we import all the packages necessary for our flutter application.
 
-```
+```Dart
 import 'package:flutter/material.dart';
 ```
 
@@ -11,7 +11,7 @@ import 'package:flutter/material.dart';
 
 This is just starting point of our application , here we are calling our root widget , this is just like int main() in C or public static void main() in Java
 
-```
+```Dart
 void main() => runApp(MyApp());
 ```
 
@@ -19,7 +19,7 @@ void main() => runApp(MyApp());
 
 This is root widget of your application , **Title** property of the home page is being set as _Flutter Demo Home Page_ and under **Theme** we have color scheme as _blue_.
 
-```
+```Dart
 class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
@@ -39,7 +39,7 @@ This is the **Homepage** that will contain the body and other widgets in our app
 
 Here MyHomepage is a **statefulWidget** , which means the State of the homepage can be changed at anytime during the lifetime of our application, here we change the state when we click the button and increase the counter. 
 
-```
+```Dart
 class MyHomePage extends StatefulWidget {
   MyHomePage({Key key, this.title}) : super(key: key);
   final String title;
@@ -52,7 +52,7 @@ Lets look at different **components** on the homepage and see what they are doin
 
 The **onPressed** property will call the function which will increment our counter , and we add an icon on the button , by giving the icon to the child.
 
-```
+```Dart
 floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
         tooltip: 'Increment',
@@ -62,7 +62,7 @@ floatingActionButton: FloatingActionButton(
 
 This function will increment the counter and **SetState** will update the the value of the counter , so that our application will reflect the changes.
 
-```
+```Dart
 int _counter = 0;
 
   void _incrementCounter() {
@@ -74,7 +74,7 @@ int _counter = 0;
 
 We will use the **Text Widget** to display the value of the counter , that will be updated everytime we click the button.
 
-```
+```Dart
 children: <Widget>[
             Text(
               'You have pushed the button this many times:',
