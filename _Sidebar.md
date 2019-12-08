@@ -8,5 +8,5 @@
 
 ### Task 1
 - [Flutter Basics](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Flutter-:-Basics)
-- [Widgets in Flutter](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Commonly-Used-Widgets-:-Flutter)
+- [Widgets in Flutter](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Assets-and-Widgets-:-Flutter)
 - [Task Description - Build your first App](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Making%20your%20first%20App)
