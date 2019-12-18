@@ -1,4 +1,4 @@
-For this task in addition to your previous widgets you will be needing 
+For this task in addition to your previous widgets, you will be needing 
 
 - GestureDetector
 - FutureBuilders
@@ -63,7 +63,7 @@ final searchfield = new TextFormField(
 
 ## Gesture Detector
 
-Gesture Detectors are used to indentify the type of user input provided by touch, tap or simulation
+Gesture Detectors are used to identify the type of user input provided by touch, tap or simulation
 
 ```Dart
           GestureDetector(
@@ -79,3 +79,7 @@ Gesture Detectors are used to indentify the type of user input provided by touch
               },
             )
 ```
+
+Links : 
+- [Async and Await in Flutter](https://youtu.be/g9Uk1Xou0m4)
+- [Future Builder](https://www.youtube.com/watch?v=EwHMSxSWIvQ&t=25s)
