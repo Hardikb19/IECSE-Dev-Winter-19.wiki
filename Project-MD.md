@@ -15,7 +15,7 @@ We'll be introducing you to the Flutter and App Development in general, to build
 - [Introduction to JSON](#JSON)
 - [Basics of API](#API)
 - [Widgets in Flutter - 2](#Widgets-in-Flutter---2)
-- [Fetching data](#Fetch-Data)
+- [Fetching data](#Fetching-Data)
 
 # Introduction to Github
 
