@@ -77,11 +77,11 @@ brew install git
 
 **You can use *Git* now.**
 
-# Commands you'll need in this project
+# Commands required
 >First, create a Github ID, then move on.
 
-- Clone the IECSE Dev Winter Project repository  
-```git clone https://github.com/Hardikb19/IECSE-Dev-Winter-19.git```
+- Clone to a repository  
+```git clone https://github.com/{username}/{repo_name}.git```
 
 - Initialize a repository in the directory(this is just for information, you won't need this for any task) 
  ```git init <Project Name>```
