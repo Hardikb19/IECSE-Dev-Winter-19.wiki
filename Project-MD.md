@@ -1,6 +1,3 @@
-# Welcome to Dev Winter Project 2019
-
-Welcome to the App Development Winter Project 2019-20.
 
 We'll be introducing you to the Flutter and App Development in general, to build apps for real life use.  
 
