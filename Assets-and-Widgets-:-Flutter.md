@@ -59,15 +59,6 @@ flutter:
 
 
 ## Commonly Used Widgets
-
-For Task 1 we expect you to use certain commonly used Widgets like rows, columns, Containers etc
-
-***
-
-![Image](https://i.imgur.com/TJJdmc6.png)
-
-> Here we will be providing you with syntaxes and explanations of how these Widgets are used and exactly what do they represent.
-
 ***
 ## Container
 
