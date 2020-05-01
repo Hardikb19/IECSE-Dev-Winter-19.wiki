@@ -1,6 +1,6 @@
 # Table of Contents
 
-### Installations and Introduction
+### Introduction and Installations
 - [Introduction to Github](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki)
 - [Flutter Path - Windows](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Set-PATH---Flutter-(Windows))
 - [Teamviewer - Remote Debugging](https://github.com/Hardikb19/IECSE-Dev-Winter-19/wiki/Teamviewer-Setup-(Optional))
